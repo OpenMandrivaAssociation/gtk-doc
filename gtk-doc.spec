@@ -5,10 +5,10 @@
 Summary:	API documentation generation tool for GTK+ and GNOME
 Name:		gtk-doc
 Version:	1.37.1
-Release: 	1
+Release: 	2
 License: 	GPLv2+ and GFDL
 Group: 		Development/GNOME and GTK+
-Url: 		https://www.gtk.org/gtk-doc/
+Url: 		https://gitlab.gnome.org/GNOME/gtk-doc
 Source0:	https://download.gnome.org/sources/%{name}/%{version}/%{name}-%{version}.tar.xz
 Source1:	%{name}.rpmlintrc
 BuildArch: 	noarch
